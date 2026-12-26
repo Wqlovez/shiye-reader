@@ -1,0 +1,33 @@
+[package]
+name = "reader-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+leptos = { version = "0.8", features = ["csr"] }
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+web-sys = { version = "0.3", features = [
+    "Window",
+    "Document",
+    "Element",
+    "HtmlElement",
+    "HtmlInputElement",
+    "Event",
+    "EventTarget",
+    "KeyboardEvent",
+    "MouseEvent",
+    "MediaQueryList",
+    "Node",
+    "NodeList",
+    "PointerEvent",
+    "console",
+] }
+serde.workspace = true
+serde_json.workspace = true
+reader-model = { path = "../crates/reader-model" }
+serde-wasm-bindgen = "0.6"
+gloo-timers = { version = "0.3", features = ["futures"] }
+console_error_panic_hook = "0.1"

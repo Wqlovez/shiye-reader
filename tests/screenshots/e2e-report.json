@@ -1,0 +1,432 @@
+{
+  "when": "2026-12-26T08:17:45.532Z",
+  "checks": [
+    {
+      "label": "library shows book titles",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "library shows second title",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "shelf header is 书架",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "search empty copy",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "reader renders blocks",
+      "ok": true,
+      "extra": "blocks=24"
+    },
+    {
+      "label": "toolbars hidden on open",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "remote image is an offline placeholder",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "reader toolbar title",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "toolbar percent is a single value",
+      "ok": true,
+      "extra": "0%"
+    },
+    {
+      "label": "layout has real text preview",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "night theme background applies",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "font size applies live",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "font size persisted through save_settings",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "layout panel remains open after changes",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "tools remain visible after closing sheet",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "toc titles and order",
+      "ok": true,
+      "extra": "第一章 清晨|间章 桥头的灯|第二章 雨后的石桥|第三章 归途|附注 小船"
+    },
+    {
+      "label": "current toc entry is highlighted",
+      "ok": true,
+      "extra": "第一章 清晨"
+    },
+    {
+      "label": "toc target is near reading top",
+      "ok": true,
+      "extra": "{\"top\":20,\"text\":\"第二章 雨后的石桥\"}"
+    },
+    {
+      "label": "toc jump landed on chapter heading",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "tools hide after toc jump",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "validated image renders via blob URL",
+      "ok": true,
+      "extra": "{\"complete\":true,\"width\":120,\"src\":\"blob:\"}"
+    },
+    {
+      "label": "continuous scroll loads adjacent chunks",
+      "ok": true,
+      "extra": "blocks=60"
+    },
+    {
+      "label": "inline link jump relocated target",
+      "ok": true,
+      "extra": "{\"top\":20,\"pill\":\"回到刚才\"}"
+    },
+    {
+      "label": "return pill is available",
+      "ok": true,
+      "extra": "回到刚才"
+    },
+    {
+      "label": "return restores the previous visible block",
+      "ok": true,
+      "extra": "{\"blockNo\":12,\"top\":20} -> {\"blockNo\":12,\"top\":20}"
+    },
+    {
+      "label": "shelf row still first after reading",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "shelf row shows saved chapter",
+      "ok": true,
+      "extra": "EPUB / 江南日记 / 第一章 清晨 / EPUB / 3%"
+    },
+    {
+      "label": "read book keeps its progress bar",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "reopening restores the saved reading position",
+      "ok": true,
+      "extra": "{\"blockNo\":12,\"top\":20}"
+    },
+    {
+      "label": "scroll resume shows the saved line from the first visible frame",
+      "ok": true,
+      "extra": "{\"savedLine\":{\"blockNo\":23,\"offsetUtf16\":16,\"quote\":\"发出吱呀吱呀的声响。（23）\",\"endReached\":false},\"scrollFrames\":[[23,16],[23,16],[23,16],[23,16],[23,16],[23,16],[23,16],[23,16]]}"
+    },
+    {
+      "label": "EPUB layout exposes reading mode choices",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "continuous scroll is the default reading mode",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "paged mode selection updates in the open layout panel",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "layout panel stays open while switching reading mode",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "CSS columns produce multiple real pages",
+      "ok": true,
+      "extra": "{\"state\":{\"pageIndex\":2,\"pageCount\":26},\"columnWidth\":342,\"scrollLeft\":740,\"scrollWidth\":9640}"
+    },
+    {
+      "label": "switching to paged keeps the previously read sentence visible",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "paged page has a logical start anchor",
+      "ok": true,
+      "extra": "{\"blockNo\":12,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false}"
+    },
+    {
+      "label": "paged toolbar exposes previous and next page buttons",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "page switch is immediate (one microtask), without a 300-420 ms scroll animation",
+      "ok": true,
+      "extra": "{\"before\":2,\"after\":3,\"elapsed\":1.5}"
+    },
+    {
+      "label": "fast caret anchor matches the exhaustive DOM scan",
+      "ok": true,
+      "extra": "{\"fast\":{\"blockNo\":18,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false},\"slow\":{\"blockNo\":18,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false},\"fastAvg\":0.1300000011920929,\"slowOnce\":1}"
+    },
+    {
+      "label": "next page advances the logical anchor",
+      "ok": true,
+      "extra": "{\"blockNo\":18,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false}"
+    },
+    {
+      "label": "paged toolbar still shows one book percentage",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "left then right returns to the same page anchor",
+      "ok": true,
+      "extra": "{\"blockNo\":12,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false}"
+    },
+    {
+      "label": "swipe gesture dispatched on body text",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "confirmed swipe suppresses the synthetic click and keeps toolbars hidden",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "synthetic click after swipe is consumed without flashing tools",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "swipe advances the page anchor",
+      "ok": true,
+      "extra": "{\"blockNo\":18,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false}"
+    },
+    {
+      "label": "swipe keeps the toolbar hidden",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "synthetic click after reverse swipe is consumed",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "reopening restores the exact paged anchor",
+      "ok": true,
+      "extra": "{\"blockNo\":12,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false} -> {\"blockNo\":12,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false}"
+    },
+    {
+      "label": "turning past the last loaded page fetches the next in-scope chunk",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "cross-chunk paged content includes the next chapter blocks",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "a page boundary splits a long paragraph inside the block",
+      "ok": true,
+      "extra": "{\"blockNo\":30,\"offsetUtf16\":114,\"quote\":\"\",\"endReached\":false}"
+    },
+    {
+      "label": "fast caret anchor matches full scan inside a split paragraph",
+      "ok": true,
+      "extra": "{\"blockNo\":30,\"offsetUtf16\":114,\"quote\":\"\",\"endReached\":false} vs {\"blockNo\":30,\"offsetUtf16\":114,\"quote\":\"\",\"endReached\":false}"
+    },
+    {
+      "label": "paged TOC jump places the chapter heading at the top of the page",
+      "ok": true,
+      "extra": "{\"scrollLeft\":370,\"pageIndex\":1,\"pageCount\":24,\"width\":342,\"gap\":28,\"step\":370,\"expectedLeft\":24,\"headingLeft\":24,\"headingTop\":52,\"headingRight\":366,\"headingBottom\":91.953125,\"clientWidth\":390,\"scrollWidth\":8900,\"contentScrollWidth\":8852}"
+    },
+    {
+      "label": "heading page after TOC: scrollLeft is an exact page multiple",
+      "ok": true,
+      "extra": "{\"scrollLeft\":370,\"pageIndex\":1,\"pageCount\":24,\"width\":342,\"gap\":28,\"step\":370,\"expectedLeft\":24,\"headingLeft\":24,\"headingTop\":52,\"headingRight\":366,\"headingBottom\":91.953125,\"clientWidth\":390,\"scrollWidth\":8900,\"contentScrollWidth\":8852}"
+    },
+    {
+      "label": "heading page after TOC: heading starts at the page's left text edge (no previous-column sliver)",
+      "ok": true,
+      "extra": "{\"scrollLeft\":370,\"pageIndex\":1,\"pageCount\":24,\"width\":342,\"gap\":28,\"step\":370,\"expectedLeft\":24,\"headingLeft\":24,\"headingTop\":52,\"headingRight\":366,\"headingBottom\":91.953125,\"clientWidth\":390,\"scrollWidth\":8900,\"contentScrollWidth\":8852}"
+    },
+    {
+      "label": "heading page after TOC: heading is visible in the page",
+      "ok": true,
+      "extra": "{\"scrollLeft\":370,\"pageIndex\":1,\"pageCount\":24,\"width\":342,\"gap\":28,\"step\":370,\"expectedLeft\":24,\"headingLeft\":24,\"headingTop\":52,\"headingRight\":366,\"headingBottom\":91.953125,\"clientWidth\":390,\"scrollWidth\":8900,\"contentScrollWidth\":8852}"
+    },
+    {
+      "label": "next-chunk chapter heading is already painted in the blank tail, without another page turn",
+      "ok": true,
+      "extra": "{\"top\":519.328125,\"bottom\":559.28125,\"visible\":true}"
+    },
+    {
+      "label": "paged resume shows the saved column from the first visible frame",
+      "ok": true,
+      "extra": "[[19,0],[19,0],[19,0],[19,0],[19,0],[19,0],[19,0],[19,0]]"
+    },
+    {
+      "label": "reopening at a chapter heading lands at the top of that page",
+      "ok": true,
+      "extra": "{\"scrollLeft\":370,\"pageIndex\":1,\"pageCount\":24,\"width\":342,\"gap\":28,\"step\":370,\"expectedLeft\":24,\"headingLeft\":24,\"headingTop\":52,\"headingRight\":366,\"headingBottom\":91.953125,\"clientWidth\":390,\"scrollWidth\":8900,\"contentScrollWidth\":8852}"
+    },
+    {
+      "label": "heading page after reopen: scrollLeft is an exact page multiple",
+      "ok": true,
+      "extra": "{\"scrollLeft\":370,\"pageIndex\":1,\"pageCount\":24,\"width\":342,\"gap\":28,\"step\":370,\"expectedLeft\":24,\"headingLeft\":24,\"headingTop\":52,\"headingRight\":366,\"headingBottom\":91.953125,\"clientWidth\":390,\"scrollWidth\":8900,\"contentScrollWidth\":8852}"
+    },
+    {
+      "label": "heading page after reopen: heading starts at the page's left text edge (no previous-column sliver)",
+      "ok": true,
+      "extra": "{\"scrollLeft\":370,\"pageIndex\":1,\"pageCount\":24,\"width\":342,\"gap\":28,\"step\":370,\"expectedLeft\":24,\"headingLeft\":24,\"headingTop\":52,\"headingRight\":366,\"headingBottom\":91.953125,\"clientWidth\":390,\"scrollWidth\":8900,\"contentScrollWidth\":8852}"
+    },
+    {
+      "label": "heading page after reopen: heading is visible in the page",
+      "ok": true,
+      "extra": "{\"scrollLeft\":370,\"pageIndex\":1,\"pageCount\":24,\"width\":342,\"gap\":28,\"step\":370,\"expectedLeft\":24,\"headingLeft\":24,\"headingTop\":52,\"headingRight\":366,\"headingBottom\":91.953125,\"clientWidth\":390,\"scrollWidth\":8900,\"contentScrollWidth\":8852}"
+    },
+    {
+      "label": "reopened chapter heading page is filled by the next chunk without another turn",
+      "ok": true,
+      "extra": "{\"top\":519.328125,\"bottom\":559.28125,\"visible\":true}"
+    },
+    {
+      "label": "layout panel stays open when switching back to scroll",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "switching back to scroll keeps the previous paged sentence visible",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "TXT layout exposes reading mode choices",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "TXT paged anchor advances with page turn",
+      "ok": true,
+      "extra": "{\"blockNo\":6,\"offsetUtf16\":0,\"quote\":\"\",\"endReached\":false}"
+    },
+    {
+      "label": "readingMode paged is persisted through save_settings",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "Markdown stays in scroll layout even when the global preference is paged",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "Markdown layout hides the reading mode selector",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "resetting Markdown typography preserves the shared paged mode",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "resetting Markdown typography restores its font default",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "layout panel stays open after Markdown reset",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "encoding dialog title",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "gb18030 preview displays readable Chinese",
+      "ok": true,
+      "extra": "导入前确认 · 山城旧事.txt\n\n这段文字显示正常吗？\n\n选对编码，正文才不会变成乱码。切换选项可立即查看同一段文字。\n\n文字编码\nGB18030\nGBK\nBig5\nUTF-8\n"
+    },
+    {
+      "label": "import adds exactly one book",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "remove dialog uses exact warning copy",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "remove dialog defaults focus to cancel",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "cancel keeps book",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "removed book disappears from shelf",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "empty shelf illustration loads",
+      "ok": true,
+      "extra": "{\"complete\":true,\"width\":900,\"height\":660}"
+    },
+    {
+      "label": "empty shelf explains how to start",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "label": "no uncaught browser errors during E2E",
+      "ok": true,
+      "extra": "count=0"
+    }
+  ],
+  "passed": 85,
+  "failed": 0
+}

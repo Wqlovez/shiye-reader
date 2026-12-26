@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-redecode-book"
+description = "Enables the redecode_book command without any pre-configured scope."
+commands.allow = ["redecode_book"]
+
+[[permission]]
+identifier = "deny-redecode-book"
+description = "Denies the redecode_book command without any pre-configured scope."
+commands.deny = ["redecode_book"]

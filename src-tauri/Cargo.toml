@@ -1,0 +1,26 @@
+[package]
+name = "shiye"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "拾页 · 本地离线手机阅读器"
+
+[lib]
+name = "shiye_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "shiye"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde.workspace = true
+serde_json.workspace = true
+reader-model = { path = "../crates/reader-model" }
+reader-core = { path = "../crates/reader-core" }
+uuid.workspace = true
+

@@ -1,0 +1,28 @@
+{
+  "identifier": "default",
+  "description": "仅本地主窗口可调用阅读器所需的显式命令集合。",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "allow-start-import",
+    "allow-get-import",
+    "allow-cancel-import",
+    "allow-preview-text",
+    "allow-confirm-text",
+    "allow-redecode-book",
+    "allow-list-books",
+    "allow-get-cover",
+    "allow-open-book",
+    "allow-confirm-open",
+    "allow-get-toc",
+    "allow-resolve-target",
+    "allow-get-chunk",
+    "allow-get-image",
+    "allow-bind-image",
+    "allow-save-position",
+    "allow-close-book",
+    "allow-get-settings",
+    "allow-save-settings",
+    "allow-remove-book"
+  ]
+}
